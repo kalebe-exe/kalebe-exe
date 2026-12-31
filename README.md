@@ -27,4 +27,4 @@
 
 Conte como ele funciona hoje em **[kalebe.shop](https://kalebe.shop)**. Eu mostro se o caso pede IA, um script ou só um processo melhor.
 
-<sub>Estudante de Engenharia de Software na UTFPR. Londrina, Paraná.</sub>
+<sub>Estudante de Engenharia de Software na UTFPR. Atendo empresas de todo o Brasil, online.</sub>
