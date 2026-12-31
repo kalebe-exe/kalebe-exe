@@ -1,7 +1,7 @@
 <a href="https://kalebe.shop"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/kalebe-exe/kalebe-exe/main/imagens/capa-celular.svg"><img src="https://raw.githubusercontent.com/kalebe-exe/kalebe-exe/main/imagens/capa.svg" width="100%" alt="Kalebe Nascimento. IA, dados e automação para empresas."></picture></a>
 
 <p align="center">
-  <a href="https://kalebe.shop"><img alt="Conheça o kalebe.shop" src="https://img.shields.io/badge/kalebe.shop-f4b63f?style=for-the-badge"></a>
+  <a href="https://kalebe.shop"><img alt="Conheça meu site" src="https://img.shields.io/badge/Meu%20site-f4b63f?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/kalebe-exe"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1f2329?style=for-the-badge"></a>
 </p>
 
@@ -25,6 +25,6 @@
 
 ## Sua empresa tem um processo que atrasa?
 
-Conte como ele funciona hoje em **[kalebe.shop](https://kalebe.shop)**. Eu mostro se o caso pede IA, um script ou só um processo melhor.
+Conte como ele funciona hoje no **[meu site](https://kalebe.shop)**. Eu mostro se o caso pede IA, um script ou só um processo melhor.
 
 <sub>Estudante de Engenharia de Software na UTFPR. Atendo empresas de todo o Brasil, online.</sub>
